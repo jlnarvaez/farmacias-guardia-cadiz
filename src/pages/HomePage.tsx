@@ -118,7 +118,7 @@ function MunicipalityCard({ entry, now }: { entry: MunicipalityAvailability; now
 
   return (
     <Link
-      to={`/municipio/${municipality.id}`}
+      to={`/municipio/${municipality.id}/`}
       className="block rounded-card border border-line-soft bg-surface p-4 transition hover:border-rausch/40"
     >
       <div className="flex items-center justify-between gap-3">

@@ -24,7 +24,7 @@ export function municipalityWebPageGraph(
         '@type': 'WebPage',
         name: seo.title,
         description: seo.description,
-        url: `${SITE_BASE_URL}${SITE_BASE_PATH}/municipio/${municipalityId}`,
+        url: `${SITE_BASE_URL}${SITE_BASE_PATH}/municipio/${municipalityId}/`,
         inLanguage: 'es-ES',
         isPartOf: {
           '@type': 'WebSite',
@@ -89,7 +89,7 @@ export function availabilitySummaryGraph(entry: MunicipalityAvailability) {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: municipalitySeo(entry.municipality.name).title,
-    url: `${SITE_BASE_URL}${SITE_BASE_PATH}/municipio/${entry.municipality.id}`,
+    url: `${SITE_BASE_URL}${SITE_BASE_PATH}/municipio/${entry.municipality.id}/`,
     about: {
       '@type': 'ItemList',
       numberOfItems:
